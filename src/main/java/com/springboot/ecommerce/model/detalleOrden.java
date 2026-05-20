@@ -6,6 +6,8 @@ public class detalleOrden {
 	private double cantidad;
 	private double precio;
 	private double total;
+	private double total1;
+	
 	
 	public detalleOrden() {
 		
